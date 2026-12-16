@@ -75,6 +75,10 @@ Each tool has a link, its license, its GitHub stars and the catch, if there is o
 
 ## Free Claude skills & plugins
 
+- **Ruflo**: a free add-on that gives Claude Code a team of 98 helper agents with a "queen" that splits up the work, shared memory between sessions, and easy jobs sent to cheaper models.
+  [github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo) · MIT · 84K★
+  *Catch:* setup is a terminal command (`npx ruflo@latest init`), and running many agents at once still uses your Claude plan.
+
 - **Humanizer**: knows 26 habits that give AI writing away and rewrites them, so your text sounds like you. It's one text file, so it works in ChatGPT too.
   [github.com/blader/humanizer](https://github.com/blader/humanizer) · MIT · 81K★
   *Catch:* it can add details that weren't in your draft, so check the facts before you post.
