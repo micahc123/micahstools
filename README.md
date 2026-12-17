@@ -75,6 +75,10 @@ Each tool has a link, its license, its GitHub stars and the catch, if there is o
 
 ## Free Claude skills & plugins
 
+- **Pro words** (mine): you type a lazy prompt like "make the streets nicer", and it rewrites it into the exact words a pro would use (wider road, sidewalks, a street lamp every 10 m) before Claude starts, and shows you the words it swapped.
+  [skills/pro-words](skills/pro-words/SKILL.md) · MIT · install: copy the folder to `~/.claude/skills/pro-words/`
+  *Catch:* it's a skill, so Claude decides when to use it. Type `/pro-words` to force it.
+
 - **Ruflo**: a free add-on that gives Claude Code a team of 98 helper agents with a "queen" that splits up the work, shared memory between sessions, and easy jobs sent to cheaper models.
   [github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo) · MIT · 84K★
   *Catch:* setup is a terminal command (`npx ruflo@latest init`), and running many agents at once still uses your Claude plan.
